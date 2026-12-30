@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Happy New Year 2027 ✦ كل سنة وإنتِ معايا العمر كله يا نور</title>
+  <meta name="description" content="Happy New Year 2027 — كل سنة وإنتِ معايا العمر كله يا نور (نونو) ✨" />
+  <meta name="theme-color" content="#0b0907" />
+
+  <meta property="og:title" content="Happy New Year 2027 ✦ كل سنة وإنتِ معايا يا نور" />
+  <meta property="og:description" content="أحلى بداية لـ 2027 وإنتِ معايا العمر كله يا نور عيني 🎆💛" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="photos/e7866cbf-d88c-483b-b547-bb2194c9ffd5.jpeg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@300;400;600;700;800&family=Cinzel+Decorative:wght@700;900&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Shimmering Gold Sparkles & Grand Fireworks Canvas -->
+  <canvas id="gala-canvas" aria-hidden="true"></canvas>
+
+  <!-- Dedicated Romantic Audio -->
+  <audio id="cassette-audio" src="song.mp3" preload="metadata" loop></audio>
+
+  <!-- =========================================================
+       SCENE 1: CENTERED ART DECO GALA POSTER (NO 2-COLUMN HERO!)
+       ========================================================= -->
+  <header id="stage" class="gala-poster-section">
+    <div class="deco-frame">
+      <span class="deco-corner tl" aria-hidden="true"></span>
+      <span class="deco-corner tr" aria-hidden="true"></span>
+      <span class="deco-corner bl" aria-hidden="true"></span>
+      <span class="deco-corner br" aria-hidden="true"></span>
+
+      <div class="poster-top-meta" dir="ltr">
+        <span>31 DEC 2026</span>
+        <span class="meta-diamond">◆</span>
+        <span>EDITION FOR NOUR</span>
+        <span class="meta-diamond">◆</span>
+        <span>01 JAN 2027</span>
+      </div>
+
+      <div class="poster-year" dir="ltr">2027</div>
+
+      <!-- Centered Cross-Fading Cinema Portrait Medallion -->
+      <div class="cinema-medallion" id="cinema-medallion" title="اضغطي لتكبير الصورة">
+        <div class="medallion-halo" aria-hidden="true"></div>
+        <img id="hero-reel-img" src="photos/e7866cbf-d88c-483b-b547-bb2194c9ffd5.jpeg" alt="نور في ليلة رأس السنة" />
+        <div class="medallion-caption" dir="ltr">HAPPY NEW YEAR • NOUR</div>
+      </div>
+
+      <h1 class="poster-title">كل سنة وإنتِ معايا <span>العمر كله</span></h1>
+      <p class="poster-quote">
+        وداعًا لـ 2026 بأجمل ما فيها وهو وجودك... وأهلاً بـ 2027 وأول دعوة فيها إنك متفارقينيش أبدًا يا نور عيني 🤍✨
+      </p>
+
+      <!-- Sleek Horizontal Countdown Strip -->
+      <div class="ticker-strip" id="ticker-strip">
+        <span class="ticker-label" id="ticker-label">العد التنازلي لمنتصف ليل 2027</span>
+        <div class="ticker-clock" id="ticker-clock" dir="ltr">
+          <span><b id="t-days">00</b><small>يوم</small></span>
+          <i>:</i>
+          <span><b id="t-hours">00</b><small>ساعة</small></span>
+          <i>:</i>
+          <span><b id="t-mins">00</b><small>دقيقة</small></span>
+          <i>:</i>
+          <span><b id="t-secs">00</b><small>ثانية</small></span>
+        </div>
+      </div>
+
+      <div class="poster-actions">
+        <button type="button" class="btn-foil" id="start-gala-btn">شغّلي الأغنية واحتفلي 🎆🎵</button>
+        <a href="#scratch" class="btn-noir">اكشطي هدايا 2027 🪙</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       SCENE 2: INTERACTIVE GOLD-FOIL SCRATCH-OFF CARDS (CANVAS!)
+       ========================================================= -->
+  <section id="scratch" class="gala-sec">
+    <div class="wrap">
+      <div class="sec-banner">
+        <span class="deco-line"></span>
+        <div>
+          <p class="en-kicker" dir="ltr">GOLD FOIL SECRETS • RUB TO REVEAL</p>
+          <h2>اكشطي الكروت الذهبية وشوفي أسرار 2027 🪙✨</h2>
+          <p class="sub-line">مرّري صباعك (أو الماوس) على اللون الدهبي عشان تكتشفي الرسالة المخفية تحته</p>
+        </div>
+        <span class="deco-line"></span>
+      </div>
+
+      <div class="scratch-grid" id="scratch-grid"></div>
+
+      <div class="center-row">
+        <button type="button" class="btn-noir btn-sm" id="reveal-all-scratch">اكشطي الكروت كلها مرة واحدة ✨</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SCENE 3: SPIN THE 2027 SURPRISE WHEEL (CUSTOM CANVAS WHEEL!)
+       ========================================================= -->
+  <section id="wheel" class="gala-sec sec-noir-alt">
+    <div class="wrap">
+      <div class="sec-banner">
+        <span class="deco-line"></span>
+        <div>
+          <p class="en-kicker" dir="ltr">WHEEL OF 2027 • SPIN FOR YOUR PROMISE</p>
+          <h2>عجلة مفاجآت 2027 لـ نور 🎡✨</h2>
+          <p class="sub-line">لفّي العجلة وشوفي أول وعد ومفاجأة مستنياكي في السنة الجديدة!</p>
+        </div>
+        <span class="deco-line"></span>
+      </div>
+
+      <div class="wheel-arena">
+        <div class="wheel-stage">
+          <div class="wheel-pointer" aria-hidden="true">▼</div>
+          <canvas id="wheel-canvas" width="380" height="380" aria-label="عجلة مفاجآت 2027"></canvas>
+          <button type="button" class="wheel-hub" id="spin-btn">لـفّي</button>
+        </div>
+
+        <div class="wheel-result-card" id="wheel-result-card">
+          <div class="wr-idle" id="wr-idle">
+            <span class="wr-star">✦</span>
+            <h3>جاهزة تشوفي حظك في 2027؟</h3>
+            <p>اضغطي على <strong>«لفّي»</strong> في نص العجلة وهتطلعلك بطاقة مفاجأة بصورتك!</p>
+            <button type="button" class="btn-foil" id="spin-btn-alt">لفّي العجلة دلوقتي 🎡</button>
+          </div>
+
+          <div class="wr-won" id="wr-won" hidden>
+            <img id="wr-img" src="" alt="" />
+            <div class="wr-copy">
+              <span class="wr-badge" dir="ltr">2027 PROMISE TICKET</span>
+              <h3 id="wr-title"></h3>
+              <p id="wr-note"></p>
+              <button type="button" class="btn-foil btn-sm" id="spin-again-btn">لفّي تاني ✨</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SCENE 4: HANGING FAIRY-LIGHTS POLAROID WALL (ALL 45 PHOTOS!)
+       ========================================================= -->
+  <section id="wall" class="gala-sec">
+    <div class="wrap">
+      <div class="sec-banner">
+        <span class="deco-line"></span>
+        <div>
+          <p class="en-kicker" dir="ltr">FAIRYLIGHT POLAROID WALL • 45 MEMORIES</p>
+          <h2>حائط ذكرياتنا المعلّق بالأنوار (45 صورة) 🎞️✨</h2>
+          <p class="sub-line">كل صورك معلّقة على حبل أنوار دافي... اضغطي على أي صورة لتكبيرها أو تشغيل العرض التلقائي</p>
+        </div>
+        <span class="deco-line"></span>
+      </div>
+
+      <div class="wall-controls">
+        <div class="wall-filters" id="wall-filters">
+          <button type="button" class="wf-btn active" data-cat="all">الكل (45)</button>
+          <button type="button" class="wf-btn" data-cat="winter">أنوار وسهرة (9)</button>
+          <button type="button" class="wf-btn" data-cat="sun">ذكريات دافية (20)</button>
+          <button type="button" class="wf-btn" data-cat="sea">غروب وبحر (14)</button>
+          <button type="button" class="wf-btn" data-cat="close">أقرب لقلبي (2)</button>
+        </div>
+        <button type="button" class="btn-foil btn-sm" id="wall-cinema-btn">▶ عرض سينمائي لكل الصور</button>
+      </div>
+
+      <!-- Glowing String-Light Polaroid Wall -->
+      <div class="polaroid-wall" id="polaroid-wall"></div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SCENE 5: RETRO GOLD CASSETTE + MIDNIGHT LETTER + WHATSAPP
+       ========================================================= -->
+  <section id="cassette" class="gala-sec sec-noir-alt">
+    <div class="wrap">
+      <div class="midnight-split">
+
+        <!-- Animated Spinning Vintage Gold Cassette Player -->
+        <div class="cassette-column">
+          <div class="cassette-deck" id="cassette-deck">
+            <div class="cassette-label">
+              <div class="cas-top-row" dir="ltr">
+                <span>SIDE A • 2027</span>
+                <span>FOR NOUR</span>
+              </div>
+              <div class="cas-title">يا روحي — أحمد بتشان</div>
+              <div class="cas-window">
+                <div class="spool spool-l" aria-hidden="true"><i></i><i></i><i></i></div>
+                <div class="tape-bridge"></div>
+                <div class="spool spool-r" aria-hidden="true"><i></i><i></i><i></i></div>
+              </div>
+            </div>
+
+            <div class="cas-controls">
+              <button type="button" class="cas-play" id="cas-play-btn" aria-label="تشغيل أو إيقاف الكاسيت">▶ تشغيل الكاسيت</button>
+              <div class="cas-progress" dir="ltr">
+                <span id="cas-cur">0:00</span>
+                <input type="range" id="cas-seek" min="0" max="100" value="0" aria-label="تقديم أو تأخير الأغنية" />
+                <span id="cas-dur">0:00</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- WhatsApp New Year Reply Box -->
+          <div class="wa-ticket">
+            <h3>ابعتيلي أول رسالة في 2027 💚</h3>
+            <div class="wa-presets" id="wa-presets">
+              <button type="button" class="wa-chip">Happy New Year يا حبيبي، وإنت معايا العمر كله ❤️✨</button>
+              <button type="button" class="wa-chip">الموقع والكروت الذهبية يجننوا بجد 🥹🤍</button>
+              <button type="button" class="wa-chip">كل سنة وإحنا سوا ومبنفارقش بعض يارب 🎆</button>
+            </div>
+            <form id="wa-form">
+              <textarea id="wa-input" rows="2" placeholder="اكتبيلي كلمتك في بداية 2027..." maxlength="280"></textarea>
+              <button type="submit" class="btn-wa-gold">ابعتيها على واتساب 💚✨</button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Art Deco Midnight Letter -->
+        <article class="gala-letter">
+          <div class="gl-head" dir="ltr">✦ MIDNIGHT LETTER • 2027 ✦</div>
+          <h2>كل سنة وإنتِ معايا العمر كله يا نور</h2>
+          <p>
+            <strong>Happy New Year يا أحلى نور في الدنيا 🤍</strong><br />
+            مع آخر دقايق في 2026 وأول لحظة في <strong>2027</strong>، كنت عايز أقولك كلمة واحدة طالعة من قلبي بصدق: وجودك في حياتي هو أعظم هدية وأجمل رزق ربنا بعتهولي.
+          </p>
+          <p>
+            كل سنة بتعدي بحبك فيها أكتر من اللي قبلها، وكل يوم معاكي بيثبتلي إن الدنيا بتحلو بيكي إنتِ وبس. شكرًا على كل ضحكة، وكل لحظة دافية، وكل مرة كنتي فيها سندي وونسي وراحة بالي.
+          </p>
+          <p>
+            يارب سنة <strong>2027</strong> تجيبلك كل اللي بتتمنيه وأكتر، وتبعد عنك أي زعل أو تعب، وتفضل إيدينا في إيدين بعض سنة ورا سنة... <strong>العمر كله يا نونو</strong>.
+          </p>
+          <div class="gl-sign">
+            <span>مع كل حبي في بداية 2027 وكل السنين الجاية ✨</span>
+            <a class="gl-song-link" href="https://suno.com/song/d5a9c1e5-0b6e-41f6-be03-b132f52b635a" target="_blank" rel="noopener noreferrer">
+              🎧 اسمعي أغنيتك المخصوصة: يا نور عيني
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Minimal Art Deco Footer -->
+  <footer class="gala-footer">
+    <p dir="ltr">HAPPY NEW YEAR 2027 • NOUR</p>
+    <small>كل سنة وإنتِ معايا العمر كله 🤍</small>
+  </footer>
+
+  <!-- =========================================================
+       FLOATING BOTTOM GLASS DOCK (COMPLETELY DIFFERENT NAVIGATION!)
+       ========================================================= -->
+  <nav class="bottom-dock" aria-label="التنقل السريع">
+    <a href="#stage" class="dock-item" title="البداية"><span>✦</span><small>2027</small></a>
+    <a href="#scratch" class="dock-item" title="كروت الكشط"><span>🪙</span><small>اكشطي</small></a>
+    <a href="#wheel" class="dock-item" title="عجلة المفاجآت"><span>🎡</span><small>العجلة</small></a>
+    <a href="#wall" class="dock-item" title="حائط الصور"><span>🎞️</span><small>45 صورة</small></a>
+    <a href="#cassette" class="dock-item" title="الكاسيت والرسالة"><span>📼</span><small>رسالتي</small></a>
+    <button type="button" class="dock-item dock-music" id="dock-music-btn" title="تشغيل أو إيقاف الأغنية">
+      <span id="dock-music-ico">▶</span><small>يا روحي</small>
+    </button>
+    <button type="button" class="dock-item dock-fw" id="dock-fw-btn" title="ألعاب نارية">
+      <span>🎆</span><small>احتفال</small>
+    </button>
+  </nav>
+
+  <!-- Fullscreen Polaroid Lightbox -->
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="عرض الصورة">
+    <div class="lb-dim" id="lb-dim"></div>
+    <div class="lb-top">
+      <span id="lb-counter" dir="ltr">1 / 45</span>
+      <div class="lb-right">
+        <button type="button" class="lb-btn" id="lb-auto">▶ عرض تلقائي</button>
+        <button type="button" class="lb-btn lb-x" id="lb-close" aria-label="إغلاق">✕</button>
+      </div>
+    </div>
+    <button type="button" class="lb-arrow lb-prev" id="lb-prev" aria-label="السابق">‹</button>
+    <button type="button" class="lb-arrow lb-next" id="lb-next" aria-label="التالي">›</button>
+    <div class="lb-polaroid-big" id="lb-stage">
+      <img id="lb-img" src="" alt="" />
+      <p id="lb-cap"></p>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
